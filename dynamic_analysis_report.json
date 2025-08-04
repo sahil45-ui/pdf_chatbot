@@ -1,0 +1,863 @@
+{
+  "pdf_analyses": [
+    {
+      "pdf_name": "policy.pdf",
+      "analysis": {
+        "main_topics": [
+          "Health insurance policy terms and conditions",
+          "Definitions of key insurance and medical terms",
+          "AYUSH (Ayurveda, Yoga, Unani, Siddha, Homeopathy) coverage",
+          "Cashless facility and claims process",
+          "Co-payment and cost sharing",
+          "Congenital anomalies coverage",
+          "Policy contract and disclosure norms",
+          "Roles and responsibilities of medical practitioners and centers"
+        ],
+        "potential_queries": [
+          "What is covered under the Golden Shield health insurance policy?",
+          "What is an AYUSH Day Care Centre?",
+          "How does the cashless facility work?",
+          "What is a co-payment in health insurance?",
+          "What are congenital anomalies and how are they covered?",
+          "What are the responsibilities of AYUSH medical practitioners?",
+          "What is the process for making a claim?",
+          "What information is required for policy issuance?",
+          "What is a condition precedent in insurance?",
+          "How are internal and external congenital anomalies defined?",
+          "What is the meaning of 'any one illness'?",
+          "What are the standard definitions as per IRDAI?",
+          "How are patient records maintained and accessed?",
+          "What is the insurer's liability under the policy?",
+          "What is the policy preamble and its significance?"
+        ],
+        "key_terms": [
+          "AYUSH Day Care Centre",
+          "AYUSH Hospital",
+          "Cashless Facility",
+          "Condition Precedent",
+          "Congenital Anomaly",
+          "Co-payment",
+          "Sum Insured",
+          "Disclosure to information Norm",
+          "Policy Schedule",
+          "Product Benefit Table",
+          "Accident",
+          "Any one illness",
+          "Medical Practitioner",
+          "IRDAI"
+        ],
+        "document_type": "medical insurance policy",
+        "summary": "This document outlines the terms, conditions, definitions, and coverage details of the ICICI Lombard Golden Shield health insurance policy. It includes explanations of key insurance and medical terms, describes the scope of AYUSH (traditional Indian medicine) coverage, details the claims process including cashless facilities, and specifies policyholder and provider responsibilities. The document is intended for policyholders, healthcare providers, and insurance agents."
+      },
+      "total_pages": 31
+    },
+    {
+      "pdf_name": "policyWording.pdf",
+      "analysis": {
+        "main_topics": [
+          "Health Insurance Policy Terms",
+          "Definitions of Key Insurance Terms",
+          "Coverage and Indemnity Clauses",
+          "AYUSH Healthcare Facilities",
+          "Policyholder and Insurer Obligations",
+          "Policy Schedule and Premium Payment",
+          "Exclusions and Limitations",
+          "Claims Process and Admissibility"
+        ],
+        "potential_queries": [
+          "What is covered under the Bajaj Allianz Global Health Care policy?",
+          "What does the term 'Accident' mean in this policy?",
+          "How is 'Any one Illness' defined?",
+          "What are AYUSH Hospitals and what criteria must they meet?",
+          "What is an AYUSH Day Care Centre?",
+          "Who is considered the Insured under this policy?",
+          "What are the obligations of the policyholder?",
+          "What is the process for making a claim?",
+          "What are the exclusions and limitations of this policy?",
+          "How is the premium determined and paid?",
+          "What documents are required for claim admissibility?",
+          "What is the deductible or co-payment in this policy?",
+          "How are relapses of illness treated under the policy?",
+          "What is the role of the Insurance Company\u2019s authorized representative?",
+          "How are terms interpreted if not specifically defined in the policy?"
+        ],
+        "key_terms": [
+          "Accident",
+          "Any one Illness",
+          "AYUSH Hospital",
+          "AYUSH Day Care Centre",
+          "Insured",
+          "Policyholder",
+          "Insurer",
+          "Deductible",
+          "Co-Payment",
+          "Policy Schedule",
+          "Premium",
+          "Indemnity",
+          "Exclusions",
+          "Limitations",
+          "Claim"
+        ],
+        "document_type": "medical insurance policy",
+        "summary": "This document outlines the policy wordings for the Bajaj Allianz Global Health Care insurance plan. It defines key terms, coverage details, obligations of the insured and insurer, and specific provisions related to AYUSH healthcare facilities. The document also details the process for claims, exclusions, limitations, and the interpretation of policy terms."
+      },
+      "total_pages": 49
+    },
+    {
+      "pdf_name": "airAimbulance.pdf",
+      "analysis": {
+        "main_topics": [
+          "Air Ambulance Cover",
+          "Eligibility and Coverage Limits",
+          "Exclusions and Non-Covered Scenarios",
+          "Claims and Reimbursement Process",
+          "Emergency Medical Transportation",
+          "Policy Add-On Features",
+          "Conditions for Availing Air Ambulance",
+          "Insurance Company Contact and Grievance Redressal"
+        ],
+        "potential_queries": [
+          "What is covered under the Air Ambulance Cover add-on?",
+          "What are the eligibility criteria for availing air ambulance services?",
+          "What is the maximum distance covered for air ambulance reimbursement?",
+          "How is the reimbursement amount calculated if the distance exceeds 150 km?",
+          "What are the exclusions for air ambulance coverage?",
+          "Can air ambulance expenses be claimed for non-emergency situations?",
+          "Is transportation from hospital to home covered under this add-on?",
+          "Are air ambulance services outside India covered?",
+          "What documentation is required to claim air ambulance expenses?",
+          "Who certifies the medical necessity for air ambulance use?",
+          "What is the process for filing a grievance with the insurance company?",
+          "Are injuries from unlawful acts or war covered?",
+          "Is the use of drugs a valid exclusion for air ambulance claims?",
+          "Can I claim air ambulance expenses if similar care is available at the current hospital?",
+          "How do I contact Edelweiss General Insurance for support?"
+        ],
+        "key_terms": [
+          "Air Ambulance Cover",
+          "Sum Insured",
+          "Policy Schedule",
+          "Emergency Care",
+          "Medically Necessary Treatment",
+          "Medical Practitioner",
+          "Reimbursement",
+          "Exclusions",
+          "Policy Period",
+          "Add-On Wordings",
+          "Edelweiss General Insurance",
+          "Grievance Redressal"
+        ],
+        "document_type": "medical insurance policy add-on",
+        "summary": "This document outlines the terms, conditions, coverage, and exclusions for the 'Well Baby Well Mother' Air Ambulance Cover add-on provided by Edelweiss General Insurance. It details the eligibility criteria, coverage limits, reimbursement process, and specific scenarios where air ambulance expenses are or are not covered, as well as contact information for support and grievances."
+      },
+      "total_pages": 2
+    },
+    {
+      "pdf_name": "domesticTravelInsurance.pdf",
+      "analysis": {
+        "main_topics": [
+          "Group Domestic Travel Insurance",
+          "Policy Terms and Conditions",
+          "Definitions of Key Insurance Terms",
+          "Coverage and Benefit Limits",
+          "Roles and Responsibilities (Insured, Proposer, Insurer)",
+          "Issuance of Policy and Certificates",
+          "Claims Process and Cashless Facility",
+          "Exclusions and Deductibles"
+        ],
+        "potential_queries": [
+          "What is covered under the Group Domestic Travel Insurance policy?",
+          "Who is considered an insured person under this policy?",
+          "What is the role of the proposer or group manager?",
+          "How are benefit limits determined?",
+          "What does 'cashless facility' mean in this policy?",
+          "What is a deductible and how does it apply?",
+          "What are the definitions of accident and congenital anomaly?",
+          "How are claims processed under this policy?",
+          "What documents are required to make a claim?",
+          "What are the exclusions under this insurance policy?",
+          "How is the policy issued to group members?",
+          "What is the difference between internal and external congenital anomalies?",
+          "How can I contact Cholamandalam MS General Insurance for support?",
+          "What is a condition precedent in insurance?",
+          "How are endorsements and policy schedules handled?"
+        ],
+        "key_terms": [
+          "Group Domestic Travel Insurance",
+          "Policy Schedule",
+          "Insured/Insured Person",
+          "Proposer/Policy Holder/Group Manager",
+          "Insurer/Company",
+          "Cashless Facility",
+          "Deductible",
+          "Accident/Accidental",
+          "Condition Precedent",
+          "Congenital Anomaly",
+          "Internal Congenital Anomaly",
+          "External Congenital Anomaly",
+          "Benefit Limits",
+          "Endorsements",
+          "Policy Certificate"
+        ],
+        "document_type": "insurance_policy",
+        "summary": "This document is the policy wording for a Group Domestic Travel Insurance plan issued by Cholamandalam MS General Insurance Company Limited. It outlines the terms, conditions, definitions, coverage details, roles of involved parties, and key concepts relevant to the insurance policy. The document serves as a comprehensive guide for group managers and insured members regarding their rights, responsibilities, and the scope of coverage under the group travel insurance policy."
+      },
+      "total_pages": 101
+    },
+    {
+      "pdf_name": "preamble.pdf",
+      "analysis": {
+        "main_topics": [
+          "Health Insurance Policy Coverage",
+          "Definitions of Key Insurance Terms",
+          "AYUSH Hospital and Day Care Centre",
+          "Cashless Facility",
+          "Policy Terms, Conditions, and Exclusions",
+          "Sum Insured and Coverage Limits",
+          "Roles of Medical Practitioners",
+          "Regulatory and Registration Details"
+        ],
+        "potential_queries": [
+          "What is covered under the HDFC ERGO Easy Health policy?",
+          "What does 'accident' mean in the context of this policy?",
+          "How is 'any one illness' defined?",
+          "What qualifies as an AYUSH hospital?",
+          "What is an AYUSH Day Care Centre?",
+          "What is the cashless facility and how does it work?",
+          "Who can be an AYUSH Medical Practitioner?",
+          "What are the requirements for a hospital to be recognized under this policy?",
+          "What are the policy exclusions and conditions?",
+          "How are patient records maintained and accessed?",
+          "What is the process for availing treatment at an AYUSH facility?",
+          "What is the sum insured and how is it applied?",
+          "What are the regulatory details of HDFC ERGO General Insurance?",
+          "How does the policy define in-patient and day care services?",
+          "What documentation is required for claims?"
+        ],
+        "key_terms": [
+          "Accident",
+          "Any one illness",
+          "AYUSH Hospital",
+          "AYUSH Day Care Centre",
+          "Cashless facility",
+          "Sum Insured",
+          "Policy Wording",
+          "Insured Person",
+          "Medical Practitioner",
+          "In-patient",
+          "Day care",
+          "Policy Exclusions",
+          "Registered Office",
+          "IRDAI Registration"
+        ],
+        "document_type": "medical insurance policy",
+        "summary": "This document is the policy wording for the HDFC ERGO Easy Health insurance plan. It outlines the coverage, definitions of key terms, eligibility criteria for hospitals and practitioners (including AYUSH facilities), and the process for availing cashless treatment. The document also details the terms, conditions, and exclusions governing the insurance policy."
+      },
+      "total_pages": 39
+    }
+  ],
+  "reference_data": [
+    {
+      "query": "information about Health insurance policy terms and conditions",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Coverage and details about Health insurance policy terms and conditions",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Definitions of key insurance and medical terms",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Coverage and details about Definitions of key insurance and medical terms",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about AYUSH (Ayurveda, Yoga, Unani, Siddha, Homeopathy) coverage",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Coverage and details about AYUSH (Ayurveda, Yoga, Unani, Siddha, Homeopathy) coverage",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Cashless facility and claims process",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Coverage and details about Cashless facility and claims process",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Co-payment and cost sharing",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Coverage and details about Co-payment and cost sharing",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is covered under the Golden Shield health insurance policy?",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Answer to: What is covered under the Golden Shield health insurance policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is an AYUSH Day Care Centre?",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Answer to: What is an AYUSH Day Care Centre?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "How does the cashless facility work?",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Answer to: How does the cashless facility work?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is a co-payment in health insurance?",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Answer to: What is a co-payment in health insurance?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What are congenital anomalies and how are they covered?",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Answer to: What are congenital anomalies and how are they covered?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What are the responsibilities of AYUSH medical practitioners?",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Answer to: What are the responsibilities of AYUSH medical practitioners?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is the process for making a claim?",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Answer to: What is the process for making a claim?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What information is required for policy issuance?",
+      "relevant_pdfs": [
+        "policy.pdf"
+      ],
+      "description": "Answer to: What information is required for policy issuance?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Health Insurance Policy Terms",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Coverage and details about Health Insurance Policy Terms",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Definitions of Key Insurance Terms",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Coverage and details about Definitions of Key Insurance Terms",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Coverage and Indemnity Clauses",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Coverage and details about Coverage and Indemnity Clauses",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about AYUSH Healthcare Facilities",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Coverage and details about AYUSH Healthcare Facilities",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Policyholder and Insurer Obligations",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Coverage and details about Policyholder and Insurer Obligations",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is covered under the Bajaj Allianz Global Health Care policy?",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Answer to: What is covered under the Bajaj Allianz Global Health Care policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What does the term 'Accident' mean in this policy?",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Answer to: What does the term 'Accident' mean in this policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "How is 'Any one Illness' defined?",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Answer to: How is 'Any one Illness' defined?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What are AYUSH Hospitals and what criteria must they meet?",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Answer to: What are AYUSH Hospitals and what criteria must they meet?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is an AYUSH Day Care Centre?",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Answer to: What is an AYUSH Day Care Centre?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "Who is considered the Insured under this policy?",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Answer to: Who is considered the Insured under this policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What are the obligations of the policyholder?",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Answer to: What are the obligations of the policyholder?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is the process for making a claim?",
+      "relevant_pdfs": [
+        "policyWording.pdf"
+      ],
+      "description": "Answer to: What is the process for making a claim?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Air Ambulance Cover",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Coverage and details about Air Ambulance Cover",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Eligibility and Coverage Limits",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Coverage and details about Eligibility and Coverage Limits",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Exclusions and Non-Covered Scenarios",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Coverage and details about Exclusions and Non-Covered Scenarios",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Claims and Reimbursement Process",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Coverage and details about Claims and Reimbursement Process",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Emergency Medical Transportation",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Coverage and details about Emergency Medical Transportation",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is covered under the Air Ambulance Cover add-on?",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Answer to: What is covered under the Air Ambulance Cover add-on?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What are the eligibility criteria for availing air ambulance services?",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Answer to: What are the eligibility criteria for availing air ambulance services?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is the maximum distance covered for air ambulance reimbursement?",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Answer to: What is the maximum distance covered for air ambulance reimbursement?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "How is the reimbursement amount calculated if the distance exceeds 150 km?",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Answer to: How is the reimbursement amount calculated if the distance exceeds 150 km?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What are the exclusions for air ambulance coverage?",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Answer to: What are the exclusions for air ambulance coverage?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "Can air ambulance expenses be claimed for non-emergency situations?",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Answer to: Can air ambulance expenses be claimed for non-emergency situations?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "Is transportation from hospital to home covered under this add-on?",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Answer to: Is transportation from hospital to home covered under this add-on?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "Are air ambulance services outside India covered?",
+      "relevant_pdfs": [
+        "airAimbulance.pdf"
+      ],
+      "description": "Answer to: Are air ambulance services outside India covered?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Group Domestic Travel Insurance",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Coverage and details about Group Domestic Travel Insurance",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Policy Terms and Conditions",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Coverage and details about Policy Terms and Conditions",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Definitions of Key Insurance Terms",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Coverage and details about Definitions of Key Insurance Terms",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Coverage and Benefit Limits",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Coverage and details about Coverage and Benefit Limits",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Roles and Responsibilities (Insured, Proposer, Insurer)",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Coverage and details about Roles and Responsibilities (Insured, Proposer, Insurer)",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is covered under the Group Domestic Travel Insurance policy?",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Answer to: What is covered under the Group Domestic Travel Insurance policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "Who is considered an insured person under this policy?",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Answer to: Who is considered an insured person under this policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is the role of the proposer or group manager?",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Answer to: What is the role of the proposer or group manager?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "How are benefit limits determined?",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Answer to: How are benefit limits determined?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What does 'cashless facility' mean in this policy?",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Answer to: What does 'cashless facility' mean in this policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is a deductible and how does it apply?",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Answer to: What is a deductible and how does it apply?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What are the definitions of accident and congenital anomaly?",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Answer to: What are the definitions of accident and congenital anomaly?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "How are claims processed under this policy?",
+      "relevant_pdfs": [
+        "domesticTravelInsurance.pdf"
+      ],
+      "description": "Answer to: How are claims processed under this policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Health Insurance Policy Coverage",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Coverage and details about Health Insurance Policy Coverage",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Definitions of Key Insurance Terms",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Coverage and details about Definitions of Key Insurance Terms",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about AYUSH Hospital and Day Care Centre",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Coverage and details about AYUSH Hospital and Day Care Centre",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Cashless Facility",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Coverage and details about Cashless Facility",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "information about Policy Terms, Conditions, and Exclusions",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Coverage and details about Policy Terms, Conditions, and Exclusions",
+      "type": "topic_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is covered under the HDFC ERGO Easy Health policy?",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Answer to: What is covered under the HDFC ERGO Easy Health policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What does 'accident' mean in the context of this policy?",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Answer to: What does 'accident' mean in the context of this policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "How is 'any one illness' defined?",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Answer to: How is 'any one illness' defined?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What qualifies as an AYUSH hospital?",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Answer to: What qualifies as an AYUSH hospital?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is an AYUSH Day Care Centre?",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Answer to: What is an AYUSH Day Care Centre?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What is the cashless facility and how does it work?",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Answer to: What is the cashless facility and how does it work?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "Who can be an AYUSH Medical Practitioner?",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Answer to: Who can be an AYUSH Medical Practitioner?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "What are the requirements for a hospital to be recognized under this policy?",
+      "relevant_pdfs": [
+        "preamble.pdf"
+      ],
+      "description": "Answer to: What are the requirements for a hospital to be recognized under this policy?",
+      "type": "query_based",
+      "source": "dynamic_analysis"
+    },
+    {
+      "query": "comprehensive information about Definitions of Key Insurance Terms",
+      "relevant_pdfs": [
+        "policyWording.pdf",
+        "domesticTravelInsurance.pdf",
+        "preamble.pdf"
+      ],
+      "description": "Comprehensive coverage of Definitions of Key Insurance Terms across multiple documents",
+      "type": "cross_pdf",
+      "source": "dynamic_analysis"
+    }
+  ],
+  "summary": {
+    "total_pdfs": 5,
+    "total_reference_entries": 66,
+    "dynamic_entries": 66,
+    "cross_pdf_entries": 1
+  }
+}

@@ -1,0 +1,9 @@
+langchain
+langchain_openai
+langchain_community
+langgraph
+fastapi
+qdrant_client
+sklearn
+nltk
+sentence_transformers
